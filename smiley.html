@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Desert Dream Journey</title>
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    height:100vh;
+    background:linear-gradient(to top,#f4a261,#e9c46a,#87ceeb);
+    animation: skyShift 20s linear infinite alternate;
+    font-family:Arial, sans-serif;
+}
+
+/* Sky transition */
+@keyframes skyShift{
+    from{filter:brightness(1);}
+    to{filter:brightness(0.6);}
+}
+
+/* Ground */
+.ground{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:40%;
+    background:linear-gradient(to top,#c19a6b,#e9c46a);
+}
+
+/* Boy walking */
+.boy{
+    position:absolute;
+    bottom:32%;
+    left:-80px;
+    font-size:70px;
+    animation: walk 18s linear forwards;
+}
+
+@keyframes walk{
+    from{left:-80px;}
+    to{left:80%;}
+}
+
+/* Sun */
+.sun{
+    position:absolute;
+    top:15%;
+    left:10%;
+    font-size:80px;
+    animation: sunMove 18s linear forwards;
+}
+
+@keyframes sunMove{
+    from{left:10%; top:15%;}
+    to{left:70%; top:40%;}
+}
+
+/* Star appears at night */
+.star{
+    position:absolute;
+    top:20%;
+    right:20%;
+    font-size:50px;
+    opacity:0;
+    animation: starAppear 18s linear forwards;
+}
+
+@keyframes starAppear{
+    0%{opacity:0;}
+    60%{opacity:0;}
+    70%{opacity:1;}
+    100%{opacity:1;}
+}
+
+/* Treasure */
+.treasure{
+    position:absolute;
+    bottom:32%;
+    right:10%;
+    font-size:60px;
+    opacity:0;
+    animation: treasureReveal 18s linear forwards;
+}
+
+@keyframes treasureReveal{
+    0%{opacity:0;}
+    85%{opacity:0;}
+    100%{opacity:1;}
+}
+
+/* Message */
+.message{
+    position:absolute;
+    top:10%;
+    width:100%;
+    text-align:center;
+    font-size:30px;
+    color:white;
+    letter-spacing:3px;
+    opacity:0;
+    animation: messageShow 20s ease-in-out infinite;
+}
+
+@keyframes messageShow{
+    0%,40%{opacity:0;}
+    50%,80%{opacity:1;}
+    100%{opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="message">CHASE YOUR DREAMS ✨</div>
+<div class="sun">☀️</div>
+<div class="star">⭐</div>
+<div class="boy">🚶‍♂️</div>
+<div class="treasure">💰</div>
+<div class="ground"></div>
+
+</body>
+</html>
+
+
+
+
+
+
